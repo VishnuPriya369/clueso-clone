@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+}
+
+.container {
+  padding: 40px;
+}
+
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+nav a {
+  margin-right: 15px;
+}
