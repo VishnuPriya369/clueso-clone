@@ -1,59 +1,113 @@
-# Clueso Clone – Authentication System
+# Clueso.io Clone
 
-A full-stack authentication system built using **Django REST Framework (JWT)** and **React (Vite)**.
+A full-stack clone of [Clueso.io](https://clueso.io) built with **Django REST Framework** for the backend and **React.js** for the frontend. This project replicates Clueso's core features including user authentication, dashboard, feedback collection, and AI-powered insights.
 
-## 🚀 Features
-- User login with JWT authentication
-- Access & refresh token generation
-- Token stored in localStorage
-- Protected dashboard route
-- Logout functionality
-- Secure API access using Bearer tokens
+---
 
-## 🛠 Tech Stack
-**Backend**
-- Django
-- Django REST Framework
-- Simple JWT
+## 🔹 Table of Contents
 
-**Frontend**
-- React (Vite)
-- Axios
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Installation](#installation)
+- [Usage](#usage)
+- [API Endpoints](#api-endpoints)
+- [Folder Structure](#folder-structure)
+- [Demo](#demo)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
+
+## 🔹 Project Overview
+
+Clueso.io is a product feedback and insights platform. This clone implements the following core functionalities:
+
+- User onboarding and authentication (JWT-based)
+- Dashboard to view user activity
+- Feedback submission and retrieval
+- AI-powered summary endpoint (mocked)
+- Full integration between frontend and backend
+
+This project demonstrates full-stack development, API integration, and understanding of product workflows.
+
+---
+
+## 🔹 Features
+
+1. **User Authentication**
+   - Signup, login, and JWT-based session management
+2. **Dashboard**
+   - Displays user activity and key metrics
+3. **Feedback Collection**
+   - Users can submit and retrieve feedback
+4. **AI-Powered Insights**
+   - Provides a summary of user feedback
+5. **API Integration**
+   - Frontend communicates with backend using REST APIs
+
+---
+
+## 🔹 Tech Stack
+
+**Frontend:**  
+- React.js  
+- Axios  
 - React Router
 
-## ⚙️ Setup Instructions
+**Backend:**  
+- Django 5  
+- Django REST Framework  
+- JWT Authentication
 
-### Backend
+**Database:**  
+- SQLite (default, can be changed to PostgreSQL)
+
+---
+
+## 🔹 Installation
+
+### Prerequisites
+- Python 3.13+
+- Node.js 20+
+- Git
+
+### Backend Setup
+
 ```bash
+# Navigate to backend
 cd backend
+
+# Create virtual environment
 python -m venv venv
-venv\Scripts\activate
+source venv/Scripts/activate  # Windows
+# OR
+source venv/bin/activate      # Mac/Linux
+
+# Install dependencies
 pip install -r requirements.txt
+
+# Apply migrations
+python manage.py makemigrations
 python manage.py migrate
+
+# Run server
 python manage.py runserver
 
 
 ### Frontend
+
+# Navigate to frontend
 cd frontend
+
+# Install dependencies
 npm install
-npm run dev
 
-Backend runs at: http://127.0.0.1:8000
-Frontend runs at: http://localhost:5173
-
-
-🔐 Authentication Flow
-User logs in from frontend
-
-Backend returns access & refresh tokens
-
-Access token is stored in localStorage
-
-Protected routes check token presence
-
-Logout clears token and redirects to login
+# Start React app
+npm start
 
 
-📌 Conclusion
+The frontend will run on http://localhost:3000
+and backend on http://localhost:8000
 
-This project demonstrates secure frontend–backend authentication using JWT and protected routes, similar to real-world SaaS application.
+

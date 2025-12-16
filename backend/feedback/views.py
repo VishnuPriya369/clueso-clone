@@ -1,37 +1,3 @@
-# from rest_framework.views import APIView
-# from rest_framework.response import Response
-# from .models import Feedback
-# from .serializers import FeedbackSerializer
-
-# class FeedbackView(APIView):
-
-#     def get(self, request):
-#         data = Feedback.objects.filter(user=request.user)
-#         return Response(FeedbackSerializer(data, many=True).data)
-
-#     def post(self, request):
-#         serializer = FeedbackSerializer(data=request.data)
-#         if serializer.is_valid():
-#             serializer.save(user=request.user)
-#             return Response(serializer.data, status=201)
-#         return Response(serializer.errors, status=400)
-
-
-
-# from rest_framework.decorators import api_view, permission_classes
-# from rest_framework.permissions import IsAuthenticated
-# from rest_framework.response import Response
-
-# @api_view(["GET"])
-# @permission_classes([IsAuthenticated])
-# def secure_view(request):
-#     return Response({
-#         "message": "You are authenticated!",
-#         "user": request.user.username
-#     })
-
-
-
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
